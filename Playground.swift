@@ -24,18 +24,41 @@ import Playgrounds
 //	}
 	
 	
-	/// CWC Lesson 8 Challenge: Logical Operators
+//	/// CWC Lesson 8 Challenge: Logical Operators
+//	
+//	let heightCm: Int = 119
+//	let fearOfHeights: Bool = true
+//	
+//	if heightCm >= 120 && !fearOfHeights {
+//		print("Enjoy the ride!")
+//	} else if heightCm < 120 && !fearOfHeights {
+//		print("Rider must be at-least 120cm tall!")
+//	} else if heightCm >= 120 && fearOfHeights {
+//		print("Rider must not be afraid of heights!")
+//	} else {
+//		print("Rider must be at-least 120cm tall and must not be afraid of heights!")
+//	}
 	
-	let heightCm: Int = 119
-	let fearOfHeights: Bool = true
+	/// CWC Lesson 9 Challenge: Switch Statement
 	
-	if heightCm >= 120 && !fearOfHeights {
-		print("Enjoy the ride!")
-	} else if heightCm < 120 && !fearOfHeights {
-		print("Rider must be at-least 120cm tall!")
-	} else if heightCm >= 120 && fearOfHeights {
-		print("Rider must not be afraid of heights!")
-	} else {
-		print("Rider must be at-least 120cm tall and must not be afraid of heights!")
+	let planet = "Mercury"
+	
+	switch planet {
+		case "Mercury", "Mars":
+			print("\(planet): 0.38x Earth gravity")
+		case "Venus":
+			print("Venus: 0.91x Earth gravity")
+		case "Earth":
+			print("Earth gravity")
+		case "Jupiter":
+			print("Jupiter: 2.36x Earth gravity")
+		case "Saturn":
+			print("Saturn: 0.92x Earth gravity")
+		case "Uranus":
+			print("Uranus: 0.89x Earth gravity")
+		case "Neptune":
+			print("Neptune: 1.12x Earth gravity")
+		default:
+			print("Unknown Planet!")
 	}
 }
