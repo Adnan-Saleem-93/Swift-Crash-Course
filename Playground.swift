@@ -39,26 +39,34 @@ import Playgrounds
 //		print("Rider must be at-least 120cm tall and must not be afraid of heights!")
 //	}
 	
-	/// CWC Lesson 9 Challenge: Switch Statement
+//	/// CWC Lesson 9 Challenge: Switch Statement
+//	
+//	let planet = "Mercury"
+//	
+//	switch planet {
+//		case "Mercury", "Mars":
+//			print("\(planet): 0.38x Earth gravity")
+//		case "Venus":
+//			print("Venus: 0.91x Earth gravity")
+//		case "Earth":
+//			print("Earth gravity")
+//		case "Jupiter":
+//			print("Jupiter: 2.36x Earth gravity")
+//		case "Saturn":
+//			print("Saturn: 0.92x Earth gravity")
+//		case "Uranus":
+//			print("Uranus: 0.89x Earth gravity")
+//		case "Neptune":
+//			print("Neptune: 1.12x Earth gravity")
+//		default:
+//			print("Unknown Planet!")
+//	}
 	
-	let planet = "Mercury"
+	/// CWC Lesson 10 Challenge: Ternary Operators
 	
-	switch planet {
-		case "Mercury", "Mars":
-			print("\(planet): 0.38x Earth gravity")
-		case "Venus":
-			print("Venus: 0.91x Earth gravity")
-		case "Earth":
-			print("Earth gravity")
-		case "Jupiter":
-			print("Jupiter: 2.36x Earth gravity")
-		case "Saturn":
-			print("Saturn: 0.92x Earth gravity")
-		case "Uranus":
-			print("Uranus: 0.89x Earth gravity")
-		case "Neptune":
-			print("Neptune: 1.12x Earth gravity")
-		default:
-			print("Unknown Planet!")
-	}
+	let testScore: Int = 45
+	
+	let result = testScore >= 50 ? "Pass" : "Fail"
+	
+	print("Score: \(testScore) - Result: \(result)")
 }
